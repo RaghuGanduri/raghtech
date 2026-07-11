@@ -33,7 +33,7 @@ public class AccountController {
 		account.setName("Kiran");
 		accounts.add(account);
 		//added logger statement for debugging
-		System.out.println("Account List Size :: "+accounts.size());
+		System.out.println("Accounts List Size :: "+accounts.size());
 		return  accounts;
 	}
 
